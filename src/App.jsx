@@ -9,7 +9,7 @@ import WellnessExperience from './components/WellnessExperience';
 import Testimonials from './components/Testimonials';
 import Blog from './components/Blog';
 import Booking from './components/Booking';
-import Footer from './components//Footer';
+import Footer from './components/Footer';
 
 function App() {
   return (
